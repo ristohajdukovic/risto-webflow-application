@@ -1,0 +1,843 @@
+{
+  "viewports": [
+    {
+      "viewport": "1920x1080",
+      "mobileLayout": false,
+      "layout": {
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "image": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080,
+          "right": 1920,
+          "bottom": 1080,
+          "naturalWidth": 1920,
+          "naturalHeight": 1440,
+          "currentSrc": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1448&fm=webp&q=72"
+        },
+        "title": {
+          "x": 395.359375,
+          "y": 33.796875,
+          "width": 723,
+          "height": 40.46875,
+          "right": 1118.359375,
+          "bottom": 74.265625
+        },
+        "controls": {
+          "x": 1703.328125,
+          "y": 18,
+          "width": 184.671875,
+          "height": 46,
+          "right": 1888,
+          "bottom": 64
+        },
+        "dockDisplay": "none",
+        "hotspotsDisplay": "block",
+        "dockTargets": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        ],
+        "mobile": false
+      },
+      "errors": [],
+      "metrics": {
+        "cls": 4.1707356770833335e-7,
+        "longTasks": [
+          64,
+          66,
+          61
+        ],
+        "lcp": 808,
+        "resources": [
+          {
+            "name": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1448&fm=webp&q=72",
+            "initiatorType": "link",
+            "transferSize": 69796,
+            "duration": 2366.9000000059605
+          },
+          {
+            "name": "http://127.0.0.1:8888/styles.css",
+            "initiatorType": "link",
+            "transferSize": 56821,
+            "duration": 22.900000005960464
+          },
+          {
+            "name": "http://127.0.0.1:8888/application.js",
+            "initiatorType": "script",
+            "transferSize": 41394,
+            "duration": 23.599999994039536
+          },
+          {
+            "name": "http://127.0.0.1:8888/assets/icons/favicon-v1.svg",
+            "initiatorType": "other",
+            "transferSize": 737,
+            "duration": 6.399999976158142
+          }
+        ],
+        "scripts": 1,
+        "initialized": "true"
+      }
+    },
+    {
+      "viewport": "1440x1000",
+      "mobileLayout": false,
+      "layout": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "innerHeight": 1000,
+        "image": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1000,
+          "right": 1440,
+          "bottom": 1000,
+          "naturalWidth": 1440,
+          "naturalHeight": 1080,
+          "currentSrc": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1448&fm=webp&q=72"
+        },
+        "title": {
+          "x": 309.53125,
+          "y": 33.796875,
+          "width": 723,
+          "height": 39.734375,
+          "right": 1032.53125,
+          "bottom": 73.53125
+        },
+        "controls": {
+          "x": 1223.328125,
+          "y": 18,
+          "width": 184.671875,
+          "height": 46,
+          "right": 1408,
+          "bottom": 64
+        },
+        "dockDisplay": "none",
+        "hotspotsDisplay": "block",
+        "dockTargets": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        ],
+        "mobile": false
+      },
+      "errors": [],
+      "metrics": {
+        "cls": 8.0078125e-7,
+        "longTasks": [
+          80,
+          55,
+          233
+        ],
+        "lcp": 860,
+        "resources": [
+          {
+            "name": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1448&fm=webp&q=72",
+            "initiatorType": "link",
+            "transferSize": 69796,
+            "duration": 2426.5999999940395
+          },
+          {
+            "name": "http://127.0.0.1:8888/styles.css",
+            "initiatorType": "link",
+            "transferSize": 56821,
+            "duration": 38
+          },
+          {
+            "name": "http://127.0.0.1:8888/application.js",
+            "initiatorType": "script",
+            "transferSize": 41394,
+            "duration": 40.30000001192093
+          },
+          {
+            "name": "http://127.0.0.1:8888/assets/icons/favicon-v1.svg",
+            "initiatorType": "other",
+            "transferSize": 737,
+            "duration": 11.799999982118607
+          }
+        ],
+        "scripts": 1,
+        "initialized": "true"
+      }
+    },
+    {
+      "viewport": "1024x768",
+      "mobileLayout": false,
+      "layout": {
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "innerHeight": 768,
+        "image": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 768,
+          "right": 1024,
+          "bottom": 768,
+          "naturalWidth": 1024,
+          "naturalHeight": 768,
+          "currentSrc": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1080&fm=webp&q=72"
+        },
+        "title": {
+          "x": 217.421875,
+          "y": 33.796875,
+          "width": 548.953125,
+          "height": 28.25,
+          "right": 766.375,
+          "bottom": 62.046875
+        },
+        "controls": {
+          "x": 807.328125,
+          "y": 18,
+          "width": 184.671875,
+          "height": 46,
+          "right": 992,
+          "bottom": 64
+        },
+        "dockDisplay": "none",
+        "hotspotsDisplay": "block",
+        "dockTargets": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          }
+        ],
+        "mobile": false
+      },
+      "errors": [],
+      "metrics": {
+        "cls": 0.0000020619481801986694,
+        "longTasks": [
+          52,
+          51
+        ],
+        "lcp": 868,
+        "resources": [
+          {
+            "name": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1080&fm=webp&q=72",
+            "initiatorType": "link",
+            "transferSize": 45314,
+            "duration": 2113.0999999940395
+          },
+          {
+            "name": "http://127.0.0.1:8888/styles.css",
+            "initiatorType": "link",
+            "transferSize": 56821,
+            "duration": 46.19999998807907
+          },
+          {
+            "name": "http://127.0.0.1:8888/application.js",
+            "initiatorType": "script",
+            "transferSize": 41394,
+            "duration": 44.400000005960464
+          },
+          {
+            "name": "http://127.0.0.1:8888/assets/icons/favicon-v1.svg",
+            "initiatorType": "other",
+            "transferSize": 737,
+            "duration": 16.299999982118607
+          }
+        ],
+        "scripts": 1,
+        "initialized": "true"
+      }
+    },
+    {
+      "viewport": "768x1024",
+      "mobileLayout": true,
+      "layout": {
+        "scrollWidth": 768,
+        "innerWidth": 768,
+        "innerHeight": 1024,
+        "image": {
+          "x": 0,
+          "y": 163.828125,
+          "width": 768,
+          "height": 784.15625,
+          "right": 768,
+          "bottom": 947.984375,
+          "naturalWidth": 960,
+          "naturalHeight": 720,
+          "currentSrc": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1080&fm=webp&q=72"
+        },
+        "title": {
+          "x": 171,
+          "y": 31.796875,
+          "width": 364.328125,
+          "height": 53.6875,
+          "right": 535.328125,
+          "bottom": 85.484375
+        },
+        "controls": {
+          "x": 559.328125,
+          "y": 16,
+          "width": 184.671875,
+          "height": 46,
+          "right": 744,
+          "bottom": 62
+        },
+        "dockDisplay": "grid",
+        "hotspotsDisplay": "none",
+        "dockTargets": [
+          {
+            "x": 8,
+            "y": 957,
+            "width": 183.5,
+            "height": 59,
+            "right": 191.5,
+            "bottom": 1016
+          },
+          {
+            "x": 197.5,
+            "y": 957,
+            "width": 183.5,
+            "height": 59,
+            "right": 381,
+            "bottom": 1016
+          },
+          {
+            "x": 387,
+            "y": 957,
+            "width": 183.5,
+            "height": 59,
+            "right": 570.5,
+            "bottom": 1016
+          },
+          {
+            "x": 576.5,
+            "y": 957,
+            "width": 183.5,
+            "height": 59,
+            "right": 760,
+            "bottom": 1016
+          }
+        ],
+        "mobile": true
+      },
+      "errors": [],
+      "metrics": {
+        "cls": 0.0000020619481801986694,
+        "longTasks": [
+          89,
+          63,
+          54
+        ],
+        "lcp": 2576,
+        "resources": [
+          {
+            "name": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1080&fm=webp&q=72",
+            "initiatorType": "link",
+            "transferSize": 45314,
+            "duration": 2462.399999976158
+          },
+          {
+            "name": "http://127.0.0.1:8888/styles.css",
+            "initiatorType": "link",
+            "transferSize": 56821,
+            "duration": 59.10000002384186
+          },
+          {
+            "name": "http://127.0.0.1:8888/application.js",
+            "initiatorType": "script",
+            "transferSize": 41394,
+            "duration": 51.89999997615814
+          },
+          {
+            "name": "http://127.0.0.1:8888/assets/icons/favicon-v1.svg",
+            "initiatorType": "other",
+            "transferSize": 737,
+            "duration": 12.599999994039536
+          }
+        ],
+        "scripts": 1,
+        "initialized": "true"
+      }
+    },
+    {
+      "viewport": "844x390",
+      "mobileLayout": true,
+      "layout": {
+        "scrollWidth": 844,
+        "innerWidth": 844,
+        "innerHeight": 390,
+        "image": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 324,
+          "right": 844,
+          "bottom": 324,
+          "naturalWidth": 843,
+          "naturalHeight": 633,
+          "currentSrc": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1080&fm=webp&q=72"
+        },
+        "title": {
+          "x": 107,
+          "y": 18,
+          "width": 556.328125,
+          "height": 24,
+          "right": 663.328125,
+          "bottom": 42
+        },
+        "controls": {
+          "x": 673.328125,
+          "y": 7,
+          "width": 160.671875,
+          "height": 46,
+          "right": 834,
+          "bottom": 53
+        },
+        "dockDisplay": "grid",
+        "hotspotsDisplay": "none",
+        "dockTargets": [
+          {
+            "x": 8,
+            "y": 330,
+            "width": 202.5,
+            "height": 55,
+            "right": 210.5,
+            "bottom": 385
+          },
+          {
+            "x": 216.5,
+            "y": 330,
+            "width": 202.5,
+            "height": 55,
+            "right": 419,
+            "bottom": 385
+          },
+          {
+            "x": 425,
+            "y": 330,
+            "width": 202.5,
+            "height": 55,
+            "right": 627.5,
+            "bottom": 385
+          },
+          {
+            "x": 633.5,
+            "y": 330,
+            "width": 202.5,
+            "height": 55,
+            "right": 836,
+            "bottom": 385
+          }
+        ],
+        "mobile": true
+      },
+      "errors": [],
+      "metrics": {
+        "cls": 0.0000059770842800199735,
+        "longTasks": [
+          54,
+          53
+        ],
+        "lcp": 2520,
+        "resources": [
+          {
+            "name": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=1080&fm=webp&q=72",
+            "initiatorType": "link",
+            "transferSize": 45314,
+            "duration": 2417.199999988079
+          },
+          {
+            "name": "http://127.0.0.1:8888/styles.css",
+            "initiatorType": "link",
+            "transferSize": 56821,
+            "duration": 46.29999998211861
+          },
+          {
+            "name": "http://127.0.0.1:8888/application.js",
+            "initiatorType": "script",
+            "transferSize": 41394,
+            "duration": 47.70000001788139
+          },
+          {
+            "name": "http://127.0.0.1:8888/assets/icons/favicon-v1.svg",
+            "initiatorType": "other",
+            "transferSize": 737,
+            "duration": 14.199999988079071
+          }
+        ],
+        "scripts": 1,
+        "initialized": "true"
+      }
+    },
+    {
+      "viewport": "390x844",
+      "mobileLayout": true,
+      "layout": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "image": {
+          "x": 0,
+          "y": 160.359375,
+          "width": 390,
+          "height": 607.625,
+          "right": 390,
+          "bottom": 767.984375,
+          "naturalWidth": 604,
+          "naturalHeight": 453,
+          "currentSrc": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=768&fm=webp&q=72"
+        },
+        "title": {
+          "x": 25,
+          "y": 53.796875,
+          "width": 284.5,
+          "height": 54.65625,
+          "right": 309.5,
+          "bottom": 108.453125
+        },
+        "controls": {
+          "x": 238.765625,
+          "y": 712,
+          "width": 139.234375,
+          "height": 46,
+          "right": 378,
+          "bottom": 758
+        },
+        "dockDisplay": "grid",
+        "hotspotsDisplay": "none",
+        "dockTargets": [
+          {
+            "x": 8,
+            "y": 777,
+            "width": 89,
+            "height": 59,
+            "right": 97,
+            "bottom": 836
+          },
+          {
+            "x": 103,
+            "y": 777,
+            "width": 89,
+            "height": 59,
+            "right": 192,
+            "bottom": 836
+          },
+          {
+            "x": 198,
+            "y": 777,
+            "width": 89,
+            "height": 59,
+            "right": 287,
+            "bottom": 836
+          },
+          {
+            "x": 293,
+            "y": 777,
+            "width": 89,
+            "height": 59,
+            "right": 382,
+            "bottom": 836
+          }
+        ],
+        "mobile": true
+      },
+      "errors": [],
+      "metrics": {
+        "cls": 0.0000046488433289044236,
+        "longTasks": [
+          54,
+          242
+        ],
+        "lcp": 2284,
+        "resources": [
+          {
+            "name": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=768&fm=webp&q=72",
+            "initiatorType": "link",
+            "transferSize": 26756,
+            "duration": 2189.5999999940395
+          },
+          {
+            "name": "http://127.0.0.1:8888/styles.css",
+            "initiatorType": "link",
+            "transferSize": 56821,
+            "duration": 40.400000005960464
+          },
+          {
+            "name": "http://127.0.0.1:8888/application.js",
+            "initiatorType": "script",
+            "transferSize": 41394,
+            "duration": 41.69999998807907
+          },
+          {
+            "name": "http://127.0.0.1:8888/assets/icons/favicon-v1.svg",
+            "initiatorType": "other",
+            "transferSize": 737,
+            "duration": 11.299999982118607
+          }
+        ],
+        "scripts": 1,
+        "initialized": "true"
+      }
+    },
+    {
+      "viewport": "360x800",
+      "mobileLayout": true,
+      "layout": {
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "innerHeight": 800,
+        "image": {
+          "x": 0,
+          "y": 152,
+          "width": 360,
+          "height": 572,
+          "right": 360,
+          "bottom": 724,
+          "naturalWidth": 558,
+          "naturalHeight": 418,
+          "currentSrc": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=768&fm=webp&q=72"
+        },
+        "title": {
+          "x": 25,
+          "y": 53.796875,
+          "width": 262.609375,
+          "height": 50.4375,
+          "right": 287.609375,
+          "bottom": 104.234375
+        },
+        "controls": {
+          "x": 208.765625,
+          "y": 668,
+          "width": 139.234375,
+          "height": 46,
+          "right": 348,
+          "bottom": 714
+        },
+        "dockDisplay": "grid",
+        "hotspotsDisplay": "none",
+        "dockTargets": [
+          {
+            "x": 8,
+            "y": 733,
+            "width": 81.5,
+            "height": 59,
+            "right": 89.5,
+            "bottom": 792
+          },
+          {
+            "x": 95.5,
+            "y": 733,
+            "width": 81.5,
+            "height": 59,
+            "right": 177,
+            "bottom": 792
+          },
+          {
+            "x": 183,
+            "y": 733,
+            "width": 81.5,
+            "height": 59,
+            "right": 264.5,
+            "bottom": 792
+          },
+          {
+            "x": 270.5,
+            "y": 733,
+            "width": 81.5,
+            "height": 59,
+            "right": 352,
+            "bottom": 792
+          }
+        ],
+        "mobile": true
+      },
+      "errors": [],
+      "metrics": {
+        "cls": 0.0000056054687499999995,
+        "longTasks": [
+          60,
+          57
+        ],
+        "lcp": 2424,
+        "resources": [
+          {
+            "name": "http://127.0.0.1:8888/.netlify/images?url=https%3A%2F%2Fs3.amazonaws.com%2Fwebflow-prod-assets%2F6a625c7b702fdff4c55a2f12%2F6a6270bd9c433901cccd1cc7_ChatGPT%2520Image%2520Jul%252023%252C%25202026%252C%252009_51_09%2520PM.png&w=768&fm=webp&q=72",
+            "initiatorType": "link",
+            "transferSize": 26756,
+            "duration": 2288.199999988079
+          },
+          {
+            "name": "http://127.0.0.1:8888/styles.css",
+            "initiatorType": "link",
+            "transferSize": 56821,
+            "duration": 43.900000005960464
+          },
+          {
+            "name": "http://127.0.0.1:8888/application.js",
+            "initiatorType": "script",
+            "transferSize": 41394,
+            "duration": 46.5
+          },
+          {
+            "name": "http://127.0.0.1:8888/assets/icons/favicon-v1.svg",
+            "initiatorType": "other",
+            "transferSize": 737,
+            "duration": 15.099999994039536
+          }
+        ],
+        "scripts": 1,
+        "initialized": "true"
+      }
+    }
+  ],
+  "axe": [
+    {
+      "viewport": "1440x1000",
+      "violations": []
+    },
+    {
+      "viewport": "390x844",
+      "violations": []
+    }
+  ],
+  "browsers": {
+    "edge": {
+      "mobileDialogSmoke": "passed",
+      "errors": []
+    },
+    "chrome": {
+      "sevenViewports": "passed"
+    }
+  },
+  "resilience": {
+    "reducedMotion": {
+      "imageAnimation": "none",
+      "dockTransition": "0s"
+    },
+    "forcedColors": {
+      "border": "solid",
+      "color": "rgb(0, 0, 0)"
+    },
+    "imageFailureReleaseMs": 1417,
+    "zoom200": "contact close remains reachable"
+  },
+  "performance": {
+    "maximumObservedSceneTransferKiB": 68,
+    "maximumCls": 0.0000059770842800199735,
+    "maximumLongTaskMs": 242,
+    "lcpByViewport": [
+      {
+        "viewport": "1920x1080",
+        "lcpMs": 808
+      },
+      {
+        "viewport": "1440x1000",
+        "lcpMs": 860
+      },
+      {
+        "viewport": "1024x768",
+        "lcpMs": 868
+      },
+      {
+        "viewport": "768x1024",
+        "lcpMs": 2576
+      },
+      {
+        "viewport": "844x390",
+        "lcpMs": 2520
+      },
+      {
+        "viewport": "390x844",
+        "lcpMs": 2284
+      },
+      {
+        "viewport": "360x800",
+        "lcpMs": 2424
+      }
+    ]
+  }
+}

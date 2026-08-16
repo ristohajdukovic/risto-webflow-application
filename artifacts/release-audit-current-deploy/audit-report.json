@@ -1,0 +1,1050 @@
+{
+  "deployUrl": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "immediateLoaderVisible": true,
+      "loaderReleaseMs": 1440,
+      "state": {
+        "title": "Risto's Webflow Designer Application",
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "headings": [
+          {
+            "level": 1,
+            "text": "THE EVIDENCE IS ON THE DESK"
+          },
+          {
+            "level": 2,
+            "text": "MOTIVATION LETTER"
+          },
+          {
+            "level": 2,
+            "text": "CURRICULUM VITAE"
+          },
+          {
+            "level": 3,
+            "text": "Profile"
+          },
+          {
+            "level": 3,
+            "text": "Experience"
+          },
+          {
+            "level": 3,
+            "text": "Webflow"
+          },
+          {
+            "level": 3,
+            "text": "Frontend development"
+          },
+          {
+            "level": 3,
+            "text": "Selected tools"
+          },
+          {
+            "level": 3,
+            "text": "Education"
+          },
+          {
+            "level": 3,
+            "text": "Languages"
+          },
+          {
+            "level": 3,
+            "text": "Contact"
+          },
+          {
+            "level": 2,
+            "text": "SELECTED WORK"
+          },
+          {
+            "level": 3,
+            "text": "Project 01"
+          },
+          {
+            "level": 3,
+            "text": "Project 02"
+          },
+          {
+            "level": 3,
+            "text": "Project 03"
+          },
+          {
+            "level": 3,
+            "text": "Project 04"
+          },
+          {
+            "level": 2,
+            "text": "CONTACT"
+          },
+          {
+            "level": 2,
+            "text": "HOW IT WAS BUILT"
+          }
+        ],
+        "landmarks": {
+          "main": 1,
+          "nav": 0,
+          "header": 6
+        },
+        "hotspots": [
+          {
+            "text": "01MOTIVATION LETTER",
+            "box": {
+              "x": 345.59375,
+              "y": 340,
+              "width": 302.390625,
+              "height": 240,
+              "right": 647.984375,
+              "bottom": 580
+            },
+            "ariaLabel": "Open motivation letter"
+          },
+          {
+            "text": "02CURRICULUM VITAE",
+            "box": {
+              "x": 676.796875,
+              "y": 450,
+              "width": 201.59375,
+              "height": 160,
+              "right": 878.390625,
+              "bottom": 610
+            },
+            "ariaLabel": "Open curriculum vitae"
+          },
+          {
+            "text": "03SELECTED WORK",
+            "box": {
+              "x": 921.59375,
+              "y": 510,
+              "width": 244.796875,
+              "height": 180,
+              "right": 1166.390625,
+              "bottom": 690
+            },
+            "ariaLabel": "Open selected work"
+          },
+          {
+            "text": "04DIRECT LINE",
+            "box": {
+              "x": 835.1875,
+              "y": 350,
+              "width": 201.59375,
+              "height": 160,
+              "right": 1036.78125,
+              "bottom": 510
+            },
+            "ariaLabel": "Open contact form"
+          },
+          {
+            "text": "05SOUND OFF",
+            "box": {
+              "x": 590.390625,
+              "y": 220,
+              "width": 259.1875,
+              "height": 200,
+              "right": 849.578125,
+              "bottom": 420
+            },
+            "ariaLabel": "Turn ambience on"
+          }
+        ],
+        "mobileDock": false,
+        "dialogs": [
+          {
+            "id": "dialog-letter",
+            "labelledby": "dialog-letter-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-cv",
+            "labelledby": "dialog-cv-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-portfolio",
+            "labelledby": "dialog-portfolio-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-contact",
+            "labelledby": "dialog-contact-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-info",
+            "labelledby": "dialog-info-title",
+            "hidden": "true"
+          }
+        ],
+        "form": {
+          "name": "Webflow Designer Application",
+          "method": "POST",
+          "action": "",
+          "netlify": null,
+          "honeypot": null,
+          "hiddenFormName": false,
+          "labels": [
+            "Name",
+            "Email",
+            "Subject",
+            "Message"
+          ],
+          "requiredFields": 4
+        },
+        "audio": [
+          {
+            "id": "app-ambience-audio",
+            "preload": "none",
+            "source": ""
+          },
+          {
+            "id": "app-static-audio",
+            "preload": "none",
+            "source": ""
+          },
+          {
+            "id": "app-telephone-audio",
+            "preload": "none",
+            "source": ""
+          }
+        ],
+        "image": {
+          "currentSrc": "https://s3.amazonaws.com/webflow-prod-assets/6a625c7b702fdff4c55a2f12/6a6270bd9c433901cccd1cc7_ChatGPT%20Image%20Jul%2023%2C%202026%2C%2009_51_09%20PM-p-1080.png",
+          "naturalWidth": 1440,
+          "naturalHeight": 1080,
+          "loading": "auto",
+          "fetchPriority": "auto",
+          "width": null,
+          "height": null
+        },
+        "placeholders": [
+          "Placeholder: Add the final introduction explaining the motivation for joining the Webflow design team.",
+          "Placeholder: Add examples that connect visual systems, responsive thinking and careful implementation.",
+          "Placeholder: Add the closing paragraph and availability for an interview.",
+          "Placeholder profile summary describing design approach, collaboration and frontend awareness.",
+          "Placeholder professional experience, responsibilities and measurable outcomes.",
+          "Placeholder Webflow projects, component systems, CMS work and responsive implementation.",
+          "Placeholder HTML, CSS and JavaScript experience supporting production design work.",
+          "Placeholder education and relevant professional training.",
+          "Placeholder spoken and written languages.",
+          "Placeholder email, telephone and professional profile links.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 01, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 02, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 03, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 04, ready to be replaced with the final case-study summary.",
+          "[Replace with email address]",
+          "[Replace with LinkedIn URL]",
+          "[Replace with location]",
+          "[Replace with availability]"
+        ],
+        "links": [
+          {
+            "text": "Skip to application",
+            "href": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/#app-main"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-01"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-02"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-03"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-04"
+          }
+        ],
+        "disabledCv": true,
+        "scripts": [
+          "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/application.js"
+        ],
+        "resources": [
+          {
+            "name": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/styles.css",
+            "initiatorType": "link",
+            "transferSize": 5190
+          },
+          {
+            "name": "https://s3.amazonaws.com/webflow-prod-assets/6a625c7b702fdff4c55a2f12/6a6270bd9c433901cccd1cc7_ChatGPT%20Image%20Jul%2023%2C%202026%2C%2009_51_09%20PM-p-1080.png",
+            "initiatorType": "img",
+            "transferSize": 0
+          },
+          {
+            "name": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/application.js",
+            "initiatorType": "script",
+            "transferSize": 4618
+          },
+          {
+            "name": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/favicon.ico",
+            "initiatorType": "other",
+            "transferSize": 1518
+          }
+        ]
+      },
+      "triggerResults": [
+        {
+          "index": 1,
+          "dialogName": "letter",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": false
+        },
+        {
+          "index": 2,
+          "dialogName": "cv",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": true
+        },
+        {
+          "index": 3,
+          "dialogName": "portfolio",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": true
+        },
+        {
+          "index": 4,
+          "dialogName": "contact",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": true
+        },
+        {
+          "index": 5,
+          "interaction": "sound",
+          "pointer": "passed",
+          "ariaPressed": "true"
+        }
+      ],
+      "keyboard": {
+        "enterOpens": true,
+        "spaceOpens": true
+      },
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "failedRequests": [],
+      "axeViolations": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "immediateLoaderVisible": true,
+      "loaderReleaseMs": 1317,
+      "state": {
+        "title": "Risto's Webflow Designer Application",
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "headings": [
+          {
+            "level": 1,
+            "text": "THE EVIDENCE IS ON THE DESK"
+          },
+          {
+            "level": 2,
+            "text": "MOTIVATION LETTER"
+          },
+          {
+            "level": 2,
+            "text": "CURRICULUM VITAE"
+          },
+          {
+            "level": 3,
+            "text": "Profile"
+          },
+          {
+            "level": 3,
+            "text": "Experience"
+          },
+          {
+            "level": 3,
+            "text": "Webflow"
+          },
+          {
+            "level": 3,
+            "text": "Frontend development"
+          },
+          {
+            "level": 3,
+            "text": "Selected tools"
+          },
+          {
+            "level": 3,
+            "text": "Education"
+          },
+          {
+            "level": 3,
+            "text": "Languages"
+          },
+          {
+            "level": 3,
+            "text": "Contact"
+          },
+          {
+            "level": 2,
+            "text": "SELECTED WORK"
+          },
+          {
+            "level": 3,
+            "text": "Project 01"
+          },
+          {
+            "level": 3,
+            "text": "Project 02"
+          },
+          {
+            "level": 3,
+            "text": "Project 03"
+          },
+          {
+            "level": 3,
+            "text": "Project 04"
+          },
+          {
+            "level": 2,
+            "text": "CONTACT"
+          },
+          {
+            "level": 2,
+            "text": "HOW IT WAS BUILT"
+          }
+        ],
+        "landmarks": {
+          "main": 1,
+          "nav": 0,
+          "header": 6
+        },
+        "hotspots": [
+          {
+            "text": "01MOTIVATION LETTER",
+            "box": {
+              "x": 245.75,
+              "y": 261.109375,
+              "width": 215.03125,
+              "height": 184.3125,
+              "right": 460.78125,
+              "bottom": 445.421875
+            },
+            "ariaLabel": "Open motivation letter"
+          },
+          {
+            "text": "02CURRICULUM VITAE",
+            "box": {
+              "x": 481.265625,
+              "y": 345.59375,
+              "width": 143.359375,
+              "height": 122.875,
+              "right": 624.625,
+              "bottom": 468.46875
+            },
+            "ariaLabel": "Open curriculum vitae"
+          },
+          {
+            "text": "03SELECTED WORK",
+            "box": {
+              "x": 655.359375,
+              "y": 391.671875,
+              "width": 174.078125,
+              "height": 138.234375,
+              "right": 829.4375,
+              "bottom": 529.90625
+            },
+            "ariaLabel": "Open selected work"
+          },
+          {
+            "text": "04DIRECT LINE",
+            "box": {
+              "x": 593.90625,
+              "y": 268.796875,
+              "width": 143.359375,
+              "height": 122.875,
+              "right": 737.265625,
+              "bottom": 391.671875
+            },
+            "ariaLabel": "Open contact form"
+          },
+          {
+            "text": "05SOUND OFF",
+            "box": {
+              "x": 419.828125,
+              "y": 168.953125,
+              "width": 184.3125,
+              "height": 153.59375,
+              "right": 604.140625,
+              "bottom": 322.546875
+            },
+            "ariaLabel": "Turn ambience on"
+          }
+        ],
+        "mobileDock": false,
+        "dialogs": [
+          {
+            "id": "dialog-letter",
+            "labelledby": "dialog-letter-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-cv",
+            "labelledby": "dialog-cv-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-portfolio",
+            "labelledby": "dialog-portfolio-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-contact",
+            "labelledby": "dialog-contact-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-info",
+            "labelledby": "dialog-info-title",
+            "hidden": "true"
+          }
+        ],
+        "form": {
+          "name": "Webflow Designer Application",
+          "method": "POST",
+          "action": "",
+          "netlify": null,
+          "honeypot": null,
+          "hiddenFormName": false,
+          "labels": [
+            "Name",
+            "Email",
+            "Subject",
+            "Message"
+          ],
+          "requiredFields": 4
+        },
+        "audio": [
+          {
+            "id": "app-ambience-audio",
+            "preload": "none",
+            "source": ""
+          },
+          {
+            "id": "app-static-audio",
+            "preload": "none",
+            "source": ""
+          },
+          {
+            "id": "app-telephone-audio",
+            "preload": "none",
+            "source": ""
+          }
+        ],
+        "image": {
+          "currentSrc": "https://s3.amazonaws.com/webflow-prod-assets/6a625c7b702fdff4c55a2f12/6a6270bd9c433901cccd1cc7_ChatGPT%20Image%20Jul%2023%2C%202026%2C%2009_51_09%20PM-p-1080.png",
+          "naturalWidth": 1024,
+          "naturalHeight": 768,
+          "loading": "auto",
+          "fetchPriority": "auto",
+          "width": null,
+          "height": null
+        },
+        "placeholders": [
+          "Placeholder: Add the final introduction explaining the motivation for joining the Webflow design team.",
+          "Placeholder: Add examples that connect visual systems, responsive thinking and careful implementation.",
+          "Placeholder: Add the closing paragraph and availability for an interview.",
+          "Placeholder profile summary describing design approach, collaboration and frontend awareness.",
+          "Placeholder professional experience, responsibilities and measurable outcomes.",
+          "Placeholder Webflow projects, component systems, CMS work and responsive implementation.",
+          "Placeholder HTML, CSS and JavaScript experience supporting production design work.",
+          "Placeholder education and relevant professional training.",
+          "Placeholder spoken and written languages.",
+          "Placeholder email, telephone and professional profile links.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 01, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 02, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 03, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 04, ready to be replaced with the final case-study summary.",
+          "[Replace with email address]",
+          "[Replace with LinkedIn URL]",
+          "[Replace with location]",
+          "[Replace with availability]"
+        ],
+        "links": [
+          {
+            "text": "Skip to application",
+            "href": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/#app-main"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-01"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-02"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-03"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-04"
+          }
+        ],
+        "disabledCv": true,
+        "scripts": [
+          "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/application.js"
+        ],
+        "resources": [
+          {
+            "name": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/styles.css",
+            "initiatorType": "link",
+            "transferSize": 5190
+          },
+          {
+            "name": "https://s3.amazonaws.com/webflow-prod-assets/6a625c7b702fdff4c55a2f12/6a6270bd9c433901cccd1cc7_ChatGPT%20Image%20Jul%2023%2C%202026%2C%2009_51_09%20PM-p-1080.png",
+            "initiatorType": "img",
+            "transferSize": 0
+          },
+          {
+            "name": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/application.js",
+            "initiatorType": "script",
+            "transferSize": 4618
+          }
+        ]
+      },
+      "triggerResults": [
+        {
+          "index": 1,
+          "dialogName": "letter",
+          "pointer": "failed",
+          "error": "locator.click: Timeout 5000ms exceeded."
+        },
+        {
+          "index": 2,
+          "dialogName": "cv",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": false
+        },
+        {
+          "index": 3,
+          "dialogName": "portfolio",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": true
+        },
+        {
+          "index": 4,
+          "dialogName": "contact",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": true
+        },
+        {
+          "index": 5,
+          "interaction": "sound",
+          "pointer": "failed",
+          "error": "locator.click: Timeout 5000ms exceeded."
+        }
+      ],
+      "keyboard": {
+        "enterOpens": true,
+        "spaceOpens": true
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "axeViolations": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "immediateLoaderVisible": true,
+      "loaderReleaseMs": 1273,
+      "state": {
+        "title": "Risto's Webflow Designer Application",
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "headings": [
+          {
+            "level": 1,
+            "text": "THE EVIDENCE IS ON THE DESK"
+          },
+          {
+            "level": 2,
+            "text": "MOTIVATION LETTER"
+          },
+          {
+            "level": 2,
+            "text": "CURRICULUM VITAE"
+          },
+          {
+            "level": 3,
+            "text": "Profile"
+          },
+          {
+            "level": 3,
+            "text": "Experience"
+          },
+          {
+            "level": 3,
+            "text": "Webflow"
+          },
+          {
+            "level": 3,
+            "text": "Frontend development"
+          },
+          {
+            "level": 3,
+            "text": "Selected tools"
+          },
+          {
+            "level": 3,
+            "text": "Education"
+          },
+          {
+            "level": 3,
+            "text": "Languages"
+          },
+          {
+            "level": 3,
+            "text": "Contact"
+          },
+          {
+            "level": 2,
+            "text": "SELECTED WORK"
+          },
+          {
+            "level": 3,
+            "text": "Project 01"
+          },
+          {
+            "level": 3,
+            "text": "Project 02"
+          },
+          {
+            "level": 3,
+            "text": "Project 03"
+          },
+          {
+            "level": 3,
+            "text": "Project 04"
+          },
+          {
+            "level": 2,
+            "text": "CONTACT"
+          },
+          {
+            "level": 2,
+            "text": "HOW IT WAS BUILT"
+          }
+        ],
+        "landmarks": {
+          "main": 1,
+          "nav": 0,
+          "header": 6
+        },
+        "hotspots": [
+          {
+            "text": "01MOTIVATION LETTER",
+            "box": {
+              "x": 39,
+              "y": 405.109375,
+              "width": 48,
+              "height": 48,
+              "right": 87,
+              "bottom": 453.109375
+            },
+            "ariaLabel": "Open motivation letter"
+          },
+          {
+            "text": "02CURRICULUM VITAE",
+            "box": {
+              "x": 187.1875,
+              "y": 388.234375,
+              "width": 48,
+              "height": 48,
+              "right": 235.1875,
+              "bottom": 436.234375
+            },
+            "ariaLabel": "Open curriculum vitae"
+          },
+          {
+            "text": "03SELECTED WORK",
+            "box": {
+              "x": 330,
+              "y": 362.90625,
+              "width": 48,
+              "height": 48,
+              "right": 378,
+              "bottom": 410.90625
+            },
+            "ariaLabel": "Open selected work"
+          },
+          {
+            "text": "04DIRECT LINE",
+            "box": {
+              "x": 287,
+              "y": 286.953125,
+              "width": 48,
+              "height": 48,
+              "right": 335,
+              "bottom": 334.953125
+            },
+            "ariaLabel": "Open contact form"
+          },
+          {
+            "text": "05SOUND OFF",
+            "box": {
+              "x": 171.59375,
+              "y": 227.875,
+              "width": 48,
+              "height": 48,
+              "right": 219.59375,
+              "bottom": 275.875
+            },
+            "ariaLabel": "Turn ambience on"
+          }
+        ],
+        "mobileDock": false,
+        "dialogs": [
+          {
+            "id": "dialog-letter",
+            "labelledby": "dialog-letter-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-cv",
+            "labelledby": "dialog-cv-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-portfolio",
+            "labelledby": "dialog-portfolio-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-contact",
+            "labelledby": "dialog-contact-title",
+            "hidden": "true"
+          },
+          {
+            "id": "dialog-info",
+            "labelledby": "dialog-info-title",
+            "hidden": "true"
+          }
+        ],
+        "form": {
+          "name": "Webflow Designer Application",
+          "method": "POST",
+          "action": "",
+          "netlify": null,
+          "honeypot": null,
+          "hiddenFormName": false,
+          "labels": [
+            "Name",
+            "Email",
+            "Subject",
+            "Message"
+          ],
+          "requiredFields": 4
+        },
+        "audio": [
+          {
+            "id": "app-ambience-audio",
+            "preload": "none",
+            "source": ""
+          },
+          {
+            "id": "app-static-audio",
+            "preload": "none",
+            "source": ""
+          },
+          {
+            "id": "app-telephone-audio",
+            "preload": "none",
+            "source": ""
+          }
+        ],
+        "image": {
+          "currentSrc": "https://s3.amazonaws.com/webflow-prod-assets/6a625c7b702fdff4c55a2f12/6a6270bd9c433901cccd1cc7_ChatGPT%20Image%20Jul%2023%2C%202026%2C%2009_51_09%20PM-p-500.png",
+          "naturalWidth": 390,
+          "naturalHeight": 292,
+          "loading": "auto",
+          "fetchPriority": "auto",
+          "width": null,
+          "height": null
+        },
+        "placeholders": [
+          "Placeholder: Add the final introduction explaining the motivation for joining the Webflow design team.",
+          "Placeholder: Add examples that connect visual systems, responsive thinking and careful implementation.",
+          "Placeholder: Add the closing paragraph and availability for an interview.",
+          "Placeholder profile summary describing design approach, collaboration and frontend awareness.",
+          "Placeholder professional experience, responsibilities and measurable outcomes.",
+          "Placeholder Webflow projects, component systems, CMS work and responsive implementation.",
+          "Placeholder HTML, CSS and JavaScript experience supporting production design work.",
+          "Placeholder education and relevant professional training.",
+          "Placeholder spoken and written languages.",
+          "Placeholder email, telephone and professional profile links.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 01, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 02, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 03, ready to be replaced with the final case-study summary.",
+          "THUMBNAIL PENDING",
+          "Placeholder category",
+          "Placeholder project role",
+          "A placeholder description for Project 04, ready to be replaced with the final case-study summary.",
+          "[Replace with email address]",
+          "[Replace with LinkedIn URL]",
+          "[Replace with location]",
+          "[Replace with availability]"
+        ],
+        "links": [
+          {
+            "text": "Skip to application",
+            "href": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/#app-main"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-01"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-02"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-03"
+          },
+          {
+            "text": "VIEW PROJECT",
+            "href": "https://example.com/project-04"
+          }
+        ],
+        "disabledCv": true,
+        "scripts": [
+          "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/application.js"
+        ],
+        "resources": [
+          {
+            "name": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/styles.css",
+            "initiatorType": "link",
+            "transferSize": 5190
+          },
+          {
+            "name": "https://s3.amazonaws.com/webflow-prod-assets/6a625c7b702fdff4c55a2f12/6a6270bd9c433901cccd1cc7_ChatGPT%20Image%20Jul%2023%2C%202026%2C%2009_51_09%20PM-p-500.png",
+            "initiatorType": "img",
+            "transferSize": 0
+          },
+          {
+            "name": "https://6a65fc6f88a6e5d6e69cbb64--sunny-pithivier-d05240.netlify.app/application.js",
+            "initiatorType": "script",
+            "transferSize": 4618
+          }
+        ]
+      },
+      "triggerResults": [
+        {
+          "index": 1,
+          "dialogName": "letter",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": false
+        },
+        {
+          "index": 2,
+          "dialogName": "cv",
+          "pointer": "passed",
+          "closeVisible": true,
+          "focusReturned": true
+        },
+        {
+          "index": 3,
+          "dialogName": "portfolio",
+          "pointer": "failed",
+          "error": "locator.click: Timeout 5000ms exceeded."
+        },
+        {
+          "index": 4,
+          "dialogName": "contact",
+          "pointer": "failed",
+          "error": "locator.click: Timeout 5000ms exceeded."
+        },
+        {
+          "index": 5,
+          "interaction": "sound",
+          "pointer": "failed",
+          "error": "locator.click: Timeout 5000ms exceeded."
+        }
+      ],
+      "keyboard": {
+        "enterOpens": true,
+        "spaceOpens": true
+      },
+      "consoleErrors": [],
+      "failedRequests": [],
+      "axeViolations": []
+    }
+  ],
+  "reducedMotion": {
+    "sceneAnimation": "none",
+    "hotspotTransition": "0s",
+    "loaderVisible": false
+  },
+  "growon": {
+    "desktop": {
+      "title": "GROWON · 그로우온",
+      "bodyText": "Digital experiences for brands people grow to love. Building websites anchored by one memorable signature scene. © 2026 그로우온. All rights reserved.",
+      "buttons": 2,
+      "animations": 0,
+      "scrollWidth": 1440,
+      "innerWidth": 1440
+    },
+    "mobile": {
+      "title": "GROWON · 그로우온",
+      "bodyText": "Digital experiences for brands people grow to love. Building websites anchored by one memorable signature scene. © 2026 그로우온. All rights reserved.",
+      "buttons": 2,
+      "animations": 0,
+      "scrollWidth": 390,
+      "innerWidth": 390
+    }
+  },
+  "testedAt": "2026-07-26T16:27:20.746Z"
+}
